@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zk-DarkPool Terminal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            },
+            colors: {
+              q: {
+                bg: 'var(--q-bg)',
+                card: 'var(--q-card)',
+                text: 'var(--q-text)',
+                muted: 'var(--q-muted)',
+                border: 'var(--q-border)',
+                input: 'var(--q-input)',
+                black: 'var(--q-black)', // Primary Action Color (Black in light, White in dark)
+                inverse: 'var(--q-inverse)', // Text on Primary Action
+                green: '#10B981',
+                red: '#F43F5E',
+              }
+            },
+            borderRadius: {
+              '3xl': '1.5rem',
+              '4xl': '2rem',
+            },
+            boxShadow: {
+              'soft': 'var(--q-shadow)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        :root {
+            --q-bg: #F3F4F6;
+            --q-card: #FFFFFF;
+            --q-text: #111827;
+            --q-muted: #6B7280;
+            --q-border: #E5E7EB;
+            --q-input: #F9FAFB;
+            --q-black: #111827;
+            --q-inverse: #FFFFFF;
+            --q-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .dark {
+            --q-bg: #030712; /* Gray 950 */
+            --q-card: #111827; /* Gray 900 */
+            --q-text: #F9FAFB; /* Gray 50 */
+            --q-muted: #9CA3AF; /* Gray 400 */
+            --q-border: #1F2937; /* Gray 800 */
+            --q-input: #1F2937;
+            --q-black: #F9FAFB; /* In dark mode, primary actions become white/light */
+            --q-inverse: #030712;
+            --q-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Clean scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--q-border);
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--q-muted);
+        }
+        body {
+            background-color: var(--q-bg);
+            color: var(--q-text);
+            transition: background-color 0.3s, color 0.3s;
+        }
+        
+        /* Smooth transitions for theme switching */
+        * {
+            transition-property: background-color, border-color, color, fill, stroke;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 200ms;
+        }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "recharts": "https://esm.sh/recharts@2.12.0?external=react,react-dom",
+    "lucide-react": "https://esm.sh/lucide-react@0.330.0?external=react",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "react-dom": "https://esm.sh/react-dom@18.2.0",
+    "react": "https://esm.sh/react@18.2.0",
+    "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

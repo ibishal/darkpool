@@ -1,0 +1,5 @@
+{
+  "name": "Zk-DarkPool Terminal",
+  "description": "A privacy-focused, high-frequency trading terminal for the ZK ecosystem featuring hidden order books and dark pool liquidity visualization.",
+  "requestFramePermissions": []
+}
